@@ -1,0 +1,10 @@
+{
+  "title": "kc probe",
+  "description": "internal test",
+  "details": {
+    "intro": { "text": "intro.md" },
+    "steps": [ { "title": "Step 1", "text": "step1.md" } ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "ubuntu" }
+}
