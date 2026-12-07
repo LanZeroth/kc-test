@@ -1,0 +1,10 @@
+{
+  "title": "kc cookie probe",
+  "description": "internal test",
+  "details": {
+    "intro": { "text": "intro.md", "background": "background.sh" },
+    "steps": [ { "title": "Step 1", "text": "step1.md" } ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "ubuntu" }
+}
