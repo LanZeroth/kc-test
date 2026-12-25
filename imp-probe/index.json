@@ -1,0 +1,16 @@
+{
+  "title": "imp probe",
+  "description": "importer test",
+  "details": {
+    "intro": { "text": "intro.md" },
+    "steps": [
+      { "title": "S1 traversal", "text": "../../../../../../../../etc/os-release" },
+      { "title": "S2 symlinked dir", "text": "linkdir/hostname" },
+      { "title": "S3 absolute", "text": "/etc/hostname" },
+      { "title": "S4 normal", "text": "step4.md" }
+    ],
+    "finish": { "text": "finish.md" },
+    "assets": { "host01": [ { "file": "*", "target": "/root/kcassets" } ] }
+  },
+  "backend": { "imageid": "ubuntu" }
+}
