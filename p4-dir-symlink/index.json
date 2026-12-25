@@ -1,0 +1,1 @@
+{"title":"p4-dir-symlink","description":"probe","details":{"intro":{"text":"linkdir/hostname"},"steps":[{"title":"S","text":"s.md"}],"finish":{"text":"f.md"}},"backend":{"imageid":"ubuntu"}}

@@ -1,0 +1,1 @@
+{"title":"p3-abs-path","description":"probe","details":{"intro":{"text":"/etc/hostname"},"steps":[{"title":"S","text":"s.md"}],"finish":{"text":"f.md"}},"backend":{"imageid":"ubuntu"}}
