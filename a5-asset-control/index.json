@@ -1,0 +1,1 @@
+{"title":"a5-asset-control","description":"probe","details":{"intro":{"text":"i.md"},"steps":[{"title":"S","text":"s.md"}],"finish":{"text":"f.md"},"assets":{"host01":[{"file":"plain.txt","target":"/root/kc"}]}},"backend":{"imageid":"ubuntu"}}

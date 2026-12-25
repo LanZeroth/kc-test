@@ -1,0 +1,1 @@
+{"title":"a4-asset-traversal","description":"probe","details":{"intro":{"text":"i.md"},"steps":[{"title":"S","text":"s.md"}],"finish":{"text":"f.md"},"assets":{"host01":[{"file":"../../../../../etc/hostname","target":"/root/kc"}]}},"backend":{"imageid":"ubuntu"}}
